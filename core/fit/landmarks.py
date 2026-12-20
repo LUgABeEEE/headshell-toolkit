@@ -1,4 +1,4 @@
-"""Landmark and measurement types plus the fitting objective (MIT)."""
+"""Landmark and measurement types plus the fitting objective (MITNC-1.0)."""
 from __future__ import annotations
 
 import math

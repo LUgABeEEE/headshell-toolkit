@@ -1,4 +1,4 @@
-"""Seedream (Volcengine Ark) image client with injectable transport (MIT)."""
+"""Seedream (Volcengine Ark) image client with injectable transport (MITNC-1.0)."""
 from __future__ import annotations
 import base64
 import json

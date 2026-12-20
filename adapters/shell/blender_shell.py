@@ -1,4 +1,4 @@
-"""Blender shell adapter: reconstructed mesh -> printable shell (MIT).
+"""Blender shell adapter: reconstructed mesh -> printable shell (MITNC-1.0).
 
 Wraps the M1b kernel (core/print/build_shell_full.py): writes a config JSON,
 runs Blender headless, then hard-gates the result with pipeline.verify.verify_stl.

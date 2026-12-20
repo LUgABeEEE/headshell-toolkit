@@ -1,4 +1,4 @@
-"""Pure-Python mesh utilities for the product kernel (MIT).
+"""Pure-Python mesh utilities for the product kernel (MITNC-1.0).
 
 No third-party dependencies: binary STL parsing, watertightness, volume, bbox, slice width.
 Units: STL coordinates are millimetres.

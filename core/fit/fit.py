@@ -1,4 +1,4 @@
-"""M2 orchestration: fit parameters to a target measurement vector (MIT)."""
+"""M2 orchestration: fit parameters to a target measurement vector (MITNC-1.0)."""
 from __future__ import annotations
 
 from dataclasses import dataclass

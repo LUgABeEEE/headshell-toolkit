@@ -1,4 +1,4 @@
-"""HeadShell parameter contract (product kernel, MIT).
+"""HeadShell parameter contract (product kernel, MITNC-1.0).
 
 The names here are our own; they intentionally do not mirror any GPL project's field names.
 

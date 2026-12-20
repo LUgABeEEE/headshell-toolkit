@@ -1,4 +1,4 @@
-"""Deterministic parameter search for fitting (MIT)."""
+"""Deterministic parameter search for fitting (MITNC-1.0)."""
 from __future__ import annotations
 
 from dataclasses import dataclass

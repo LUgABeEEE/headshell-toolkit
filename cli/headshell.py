@@ -1,4 +1,4 @@
-"""HeadShell command line (MIT).
+"""HeadShell command line (MITNC-1.0).
 
 Subcommands:
   headshell version

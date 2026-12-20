@@ -1,4 +1,4 @@
-"""Pipeline contracts (MIT).
+"""Pipeline contracts (MITNC-1.0).
 
 Stages are explicit and ordered. Every stage emits an Artifact with a content hash so the
 runner can resume without recomputing completed work.

@@ -1,4 +1,4 @@
-"""Measurement extraction and comparison for M2 fitting (MIT).
+"""Measurement extraction and comparison for M2 fitting (MITNC-1.0).
 
 Landmarks are 2D points in image pixels; `scale_mm_per_px` converts to millimetres.
 Names are our own; do not import naming from any GPL project.

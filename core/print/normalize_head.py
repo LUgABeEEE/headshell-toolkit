@@ -1,4 +1,4 @@
-"""Normalize a reconstructed head mesh into a printable, watertight blank (MIT).
+"""Normalize a reconstructed head mesh into a printable, watertight blank (MITNC-1.0).
 
 Fixes what image-to-3D output usually gets wrong: a neck stub, non-manifold
 edges, open boundaries and an unknown origin. Uses a voxel remesh so the result
@@ -174,7 +174,7 @@ vol = abs(bm.calc_volume(signed=False)); bm.free()
 mn, mx = bbox(obj)
 manifest = {
     "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
-    "kernel": "headshell.core.print.normalize_head v0.1 (MIT)",
+    "kernel": "headshell.core.print.normalize_head v0.1 (MITNC-1.0)",
     "config": cfg, "file": os.path.basename(out), "bytes": os.path.getsize(out),
     "before": before,
     "triangles": sum(len(p.vertices) - 2 for p in obj.data.polygons),

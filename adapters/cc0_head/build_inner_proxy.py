@@ -1,4 +1,4 @@
-"""Build a wearer inner-head proxy from the CC0 Blender Studio head (MIT adapter).
+"""Build a wearer inner-head proxy from the CC0 Blender Studio head (MITNC-1.0 adapter).
 
   blender -b human_base_meshes_bundle.blend -P build_inner_proxy.py -- \
       --width 150 --depth 190 --length 230 --out ../out/inner/inner_proxy.stl

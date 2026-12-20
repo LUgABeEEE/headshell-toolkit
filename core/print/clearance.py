@@ -1,4 +1,4 @@
-"""Conservative clearance checks between an outer shell and the inner proxy (MIT).
+"""Conservative clearance checks between an outer shell and the inner proxy (MITNC-1.0).
 
 This is an axis-aligned bounding-box pre-check. Exact mesh distances belong in the
 Blender kernel; this module catches gross sizing errors early and is unit-testable.
