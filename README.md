@@ -1,6 +1,7 @@
 # HeadShell Toolkit
 
 [![CI](https://github.com/LUgABeEEE/headshell-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/LUgABeEEE/headshell-toolkit/actions/workflows/ci.yml)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
 
 无头 Blender 头壳工具链：**参数契约 → 壳体外壳 → 开孔 / 通风 → 打印检查 → 评审渲染**。
 所有几何工作都在脚本里完成，可在没有桌面的机器上跑；不依赖任何在线 3D 服务。
