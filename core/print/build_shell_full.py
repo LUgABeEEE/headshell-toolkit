@@ -1,4 +1,4 @@
-"""M1b: full single-layer shell with exact clearance, vents and eye openings (MIT).
+"""M1b: full single-layer shell with exact clearance, vents and eye openings (MITNC-1.0).
 
 Pipeline:
   outer STL + inner head STL -> align -> measure min clearance (BVH)
@@ -500,7 +500,7 @@ vol = abs(bm.calc_volume(signed=False)); bm.free()
 vs2 = [outer.matrix_world @ v.co for v in me.vertices]
 mn = [min(v[i] for v in vs2) for i in range(3)]; mx = [max(v[i] for v in vs2) for i in range(3)]
 manifest = {"generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
-            "kernel": "headshell.core.print.build_shell_full v0.1 (MIT)",
+            "kernel": "headshell.core.print.build_shell_full v0.1 (MITNC-1.0)",
             "config": cfg, "file": os.path.basename(out), "bytes": os.path.getsize(out),
             "triangles": sum(len(p.vertices) - 2 for p in me.polygons),
             "polygons": len(me.polygons), "boundary_edges": boundary,

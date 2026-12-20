@@ -1,4 +1,4 @@
-"""STL verification stage (MIT)."""
+"""STL verification stage (MITNC-1.0)."""
 from __future__ import annotations
 from dataclasses import dataclass, field
 from pathlib import Path

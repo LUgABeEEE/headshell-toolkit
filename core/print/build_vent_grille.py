@@ -1,4 +1,4 @@
-"""M1b: printable vent grille for a head shell (MIT).
+"""M1b: printable vent grille for a head shell (MITNC-1.0).
 
 The grille is a separate part: it follows the shell's back curvature and drops into a
 window cut in the shell, so the shell never needs a 40-hole boolean array.
@@ -171,7 +171,7 @@ vs = [plate.matrix_world @ v.co for v in plate.data.vertices]
 mn = [min(v[i] for v in vs) for i in range(3)]; mx = [max(v[i] for v in vs) for i in range(3)]
 manifest = {
     "generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
-    "kernel": "headshell.core.print.build_vent_grille v0.1 (MIT)",
+    "kernel": "headshell.core.print.build_vent_grille v0.1 (MITNC-1.0)",
     "shell": shell_path, "file": os.path.basename(out), "bytes": os.path.getsize(out),
     "fit": {"a": round(a, 3), "b_x2": round(bq, 6), "c_z2": round(cq, 6),
             "quadratic_residual_mm": round(resid, 2), "missed_probes": missed,

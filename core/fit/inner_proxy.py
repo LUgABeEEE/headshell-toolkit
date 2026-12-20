@@ -1,4 +1,4 @@
-"""Inner wearer-head proxy for clearance checks (MIT).
+"""Inner wearer-head proxy for clearance checks (MITNC-1.0).
 
 The reference head is the CC0 Blender Studio head; measurements come from the wearer.
 All values are millimetres.

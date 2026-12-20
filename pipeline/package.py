@@ -1,4 +1,4 @@
-"""Package stage: bundle the artifacts into a deliverable zip (MIT)."""
+"""Package stage: bundle the artifacts into a deliverable zip (MITNC-1.0)."""
 from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path

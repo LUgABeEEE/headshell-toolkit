@@ -1,4 +1,4 @@
-"""Stage runner with resume and content-hash skip (MIT)."""
+"""Stage runner with resume and content-hash skip (MITNC-1.0)."""
 from __future__ import annotations
 from pathlib import Path
 from typing import Protocol

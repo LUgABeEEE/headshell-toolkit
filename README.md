@@ -58,7 +58,7 @@ tools/blender-safe.sh -b --factory-startup -P tools/studio_pair.py -- \
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。`core/`、`pipeline/`、`cli/`、`adapters/`、`tools/` 均为本项目自有代码，
+MIT + NO CLAUDE License（MITNC-1.0），见 [LICENSE](LICENSE)。`core/`、`pipeline/`、`cli/`、`adapters/`、`tools/` 均为本项目自有代码，
 不含任何第三方资产。
 
 ## 持续集成

@@ -1,4 +1,4 @@
-"""TripoSR reconstruct adapter: one image -> OBJ mesh (MIT).
+"""TripoSR reconstruct adapter: one image -> OBJ mesh (MITNC-1.0).
 
 The 3D model itself runs elsewhere (e.g. the RTX 5060 box); this adapter only
 builds the command, runs it, and validates the produced mesh.

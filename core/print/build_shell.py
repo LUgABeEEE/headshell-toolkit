@@ -1,4 +1,4 @@
-"""HeadShell print kernel (MIT): split a head-shell mesh and cut face openings.
+"""HeadShell print kernel (MITNC-1.0): split a head-shell mesh and cut face openings.
 
 This module is deliberately independent of any GPL base-model generator. It consumes a
 plain STL/OBJ base mesh and applies our own fabrication operations:
@@ -112,7 +112,7 @@ def stats(obj):
             "bbox_mm": [round(mx[i] - mn[i], 1) for i in range(3)]}
 
 manifest = {"generated_at": datetime.datetime.now().isoformat(timespec="seconds"),
-            "kernel": "headshell.core.print.build_shell v0.1 (MIT)",
+            "kernel": "headshell.core.print.build_shell v0.1 (MITNC-1.0)",
             "base": os.path.basename(base_path), "config": cfg, "parts": []}
 for obj, part_id, kind in ((front, "shell_front", "shell"), (back, "shell_back", "shell")):
     path = os.path.join(out_dir, part_id + ".stl")
